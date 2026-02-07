@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">ShopNow</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="login.html">Login</a></li>
+    <li>🛒 Cart: <span id="cart-count">0</span></li>
+  </ul>
+</nav>
+
+<section class="products">
+
+  <div class="product-card">
+    <img src="images/phone.jpg" alt="Smartphone">
+    <h3>Smartphone</h3>
+    <p>Price: ₹15000</p>
+    <button onclick="addToCart(15000)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="images/laptop.jpg" alt="Laptop">
+    <h3>Laptop</h3>
+    <p>Price: ₹55000</p>
+    <button onclick="addToCart(55000)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="images/headphones.jpg" alt="Headphones">
+    <h3>Headphones</h3>
+    <p>Price: ₹2000</p>
+    <button onclick="addToCart(2000)">Add to Cart</button>
+  </div>
+
+</section>
+
+<div class="total">
+  Total Price: ₹<span id="total-price">0</span>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
